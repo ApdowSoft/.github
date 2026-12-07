@@ -1,11 +1,11 @@
-# Welcome to ApdowSoft 👋
+# Welcome to yozSoft 👋
 
 Building modern, reliable, and user-friendly software solutions.
 
 ---
 
 ### 🚀 About Us
-**ApdowSoft** is a software development organization focused on creating practical applications, web platforms, and open-source tools.
+**YozSoft** is a software development organization focused on creating practical applications, web platforms, and open-source tools.
 
 ### 💻 What We Build
 - 🌐 **Web Applications** – Fast, responsive, and scalable websites
@@ -19,7 +19,7 @@ Building modern, reliable, and user-friendly software solutions.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
 ### 📫 Connect With Us
-- **GitHub:** [github.com/ApdowSoft](https://github.com/ApdowSoft)
+- **GitHub:** [github.com/yozSoft](https://github.com/ApdowSoft)
 - **Email:** your-email@example.com
 - **Website:** https://apdowsoft.vercel.app/
 
